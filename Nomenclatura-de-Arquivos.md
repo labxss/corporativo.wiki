@@ -8,7 +8,7 @@ Para garantir organização e facilitar a busca por documentos, utilize o seguin
 ```
 
 ## Exemplos:
-- `Relatório__DesempenhoFinanceiro_20240315_v1.pdf`
+- `Relatorio__DesempenhoFinanceiro_20240315_v1.pdf`
 - `Contrato__ClienteXYZ_20240201_v2.docx`
 - `Produto__DesignMockup_20240110_v3.png`
 
