@@ -44,9 +44,13 @@ Essa organização garante um fluxo eficiente e facilita a recuperação de info
 ## Estrutura de Pastas de código-fonte
 
 Este repositório segue a seguinte organização de pastas para manter o projeto claro e organizado:
+
 ├── doc/
+
 ├── src/
+
 ├── config/
+
 └── data/
 
 
