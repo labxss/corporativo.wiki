@@ -4,30 +4,38 @@ Este documento define a organização das pastas para os projetos, garantindo um
 
 ## Estrutura de Diretórios
 
-A organização das pastas segue dois grandes grupos:
+A pasta deve estar com o mesmo nome do Projeto da [asana](https://app.asana.com/). 
 
-### 1. Pasta **Vigente**
+No segundo nivel deve haver três pastas conforme o setor responsável: [adminitrativo], [financeiro] e [produto], em minúsculas.
+
+No terceiro nivel na pasta "produto" devem ser nomeado conforme a seção da asana.
+
+### 1. Pastas **vigentes** na raiz do drive.
 Para projetos em andamento.
 ```
-📂 Vigente
- ├── 📂 [Cliente Projeto]
- │   ├── 📂 Administrativo
- │   ├── 📂 Financeiro
- │   ├── 📂 Produto
+📂 Projeto conforme comenclatura asana
+└── 📂 [Cliente Projeto]
+    ├── 📂 administrativo
+    ├── 📂 financeiro
+    └── 📂 produto
+        ├── 📂 Seção 1
+        ├── 📂 Seção 2
+        ├── 📂 Seção (...)
+        └── 📂 Seção n
 ```
 - **[Cliente Projeto]**: Nome do cliente e do projeto.
 - **Administrativo**: Documentação administrativa do projeto.
 - **Financeiro**: Informações financeiras e orçamentárias.
 - **Produto**: Entregáveis e materiais do projeto.
 
-### 2. Pasta **Finalizado**
+### 2. Pasta **Finalizado** (arquivo morto)
 Para projetos concluídos, organizados por ano.
 ```
 📂 Finalizado
  ├── 📂 [ANO Cliente Projeto]
- │   ├── 📂 Administrativo
- │   ├── 📂 Financeiro
- │   ├── 📂 Produto
+ │   ├── 📂 administrativo
+ │   ├── 📂 financeiro
+ │   ├── 📂 produto
 ```
 - **[ANO Cliente Projeto]**: Ano de finalização seguido pelo nome do cliente e do projeto.
 - **Administrativo**: Documentação administrativa arquivada.
