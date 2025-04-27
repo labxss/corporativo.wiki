@@ -13,8 +13,8 @@ No terceiro nivel na pasta "produto" devem ser nomeado conforme a seção da asa
 ### 1. Pastas **vigentes** na raiz do drive.
 Para projetos em andamento.
 ```
-📂 Projeto conforme comenclatura asana
-└── 📂 [Cliente Projeto]
+📂 Meu Drive > Ano
+└── 📂 Projeto conforme comenclatura asana
     ├── 📂 administrativo
     ├── 📂 financeiro
     └── 📂 produto
