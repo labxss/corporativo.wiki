@@ -1,71 +1,141 @@
-# Estrutura de Pastas
+# 📂 Estrutura de Organização de Pastas
 
-Este documento define a organização das pastas para os projetos, garantindo uma estrutura padronizada e de fácil navegação.
+Este documento define a organização das pastas para os projetos do drive, garantindo uma estrutura padronizada, clara e de fácil navegação. Inclui também a estrutura para código-fonte e diretrizes para renomeação e arquivamento.
 
-## Estrutura de Diretórios
+---
 
-A pasta deve estar com o mesmo nome do Projeto da [asana](https://app.asana.com/). 
+## 📁 1. Pastas de Projetos Vigentes  
+**Caminho:** `Meu Drive > Projetos vigentes > NomeDoProjeto`
 
-No segundo nivel deve haver três pastas conforme o setor responsável: [adminitrativo], [financeiro] e [produto], em minúsculas.
-
-No terceiro nivel na pasta "produto" devem ser nomeado conforme a seção da asana.
-
-### 1. Pastas **vigentes** na raiz do drive.
-Para projetos em andamento.
+### 📦 Estrutura
 ```
-📂 Meu Drive > Ano
-└── 📂 Projeto conforme comenclatura asana
-    ├── 📂 administrativo
-    ├── 📂 financeiro
-    └── 📂 produto
-        ├── 📂 Seção 1
-        ├── 📂 Seção 2
-        ├── 📂 Seção (...)
-        └── 📂 Seção n
+📁 Meu Drive
+└── 📁 Projetos vigentes
+    └── 📁 NomeDoProjeto (conforme o Asana)
+        ├── 📁 administrativo
+        ├── 📁 financeiro
+        └── 📁 produto
+            ├── 📁 Seção 1
+            ├── 📁 Seção 2
+            └── 📁 ...
 ```
-- **[Cliente Projeto]**: Nome do cliente e do projeto.
-- **Administrativo**: Documentação administrativa do projeto.
-- **Financeiro**: Informações financeiras e orçamentárias.
-- **Produto**: Entregáveis e materiais do projeto.
 
-### 2. Pasta **Finalizado** (arquivo morto)
-Para projetos concluídos, organizados por ano.
+### 📝 Nomenclatura
+- O nome da pasta principal deve seguir **exatamente o nome do projeto no Asana**.
+- As subpastas devem estar em **minúsculas**: `administrativo`, `financeiro`, `produto`.
+- A subpasta `produto` deve conter outras pastas nomeadas conforme as **seções do projeto no Asana**.
+
+---
+
+## 📁 2. Pastas de Projetos Finalizados  
+**Caminho:** `Meu Drive > Projetos finalizados > Período > NomeDoProjeto_Ano`
+
+### 📦 Estrutura
 ```
-📂 Finalizado
- ├── 📂 [ANO Cliente Projeto]
- │   ├── 📂 administrativo
- │   ├── 📂 financeiro
- │   ├── 📂 produto
+📁 Meu Drive
+└── 📁 Projetos finalizados
+    ├── 📁 2017-2024
+    │   └── 📁 NomeDoProjeto_2021
+    │       ├── 📁 administrativo
+    │       ├── 📁 financeiro
+    │       └── 📁 produto
+    └── 📁 2025+
+        └── 📁 NomeDoProjeto_2025
+            ├── 📁 administrativo
+            ├── 📁 financeiro
+            └── 📁 produto
 ```
-- **[ANO Cliente Projeto]**: Ano de finalização seguido pelo nome do cliente e do projeto.
-- **Administrativo**: Documentação administrativa arquivada.
-- **Financeiro**: Informações financeiras e orçamentárias arquivadas.
-- **Produto**: Arquivo dos entregáveis finais.
 
-## Regras de Organização
-1. Projetos em andamento devem ser armazenados em **Vigente**.
-2. Ao concluir um projeto, movê-lo para **Finalizado**, precedendo o nome da pasta com o ano de finalização.
-3. Manter a estrutura interna de subpastas padronizada para facilitar a busca de documentos.
+### 📝 Nomenclatura
+- O nome da pasta deve seguir o padrão: `NomeDoProjeto_Ano` ou `cliente_Ano`, com **underscore** separando nome e ano.
+- Os projetos devem ser classificados em dois períodos:
+  - `2017-2024`: Projetos finalizados até 2024.
+  - `2025+`: Projetos finalizados a partir de 2025.
 
-Essa organização garante um fluxo eficiente e facilita a recuperação de informações. Para dúvidas, entre em contato com a equipe responsável pela gestão de documentos.
+---
 
-## Estrutura de Pastas de código-fonte
+## 📁 3. Conteúdo por Setor
 
-Este repositório segue a seguinte organização de pastas para manter o projeto claro e organizado:
+### 🔹 Administrativo
+Documentação administrativa do projeto.
 
-├── doc/
+**Exemplos:**
+- 🤝 Termos de parceria  
+- 📅 Planejamentos  
+- 📝 Reuniões e atas  
 
-├── src/
+### 🔹 Financeiro
+Informações financeiras e orçamentárias.
 
-├── config/
+**Exemplos:**
+- 💸 Orçamentos  
+- 🧾 Notas fiscais  
+- 📌 Comprovantes de pagamento  
 
-└── data/
+### 🔹 Produto
+Entregáveis e materiais do projeto.
 
+**Exemplos:**
+- ✍️ Manuscritos  
+- 🎨 Capas e ilustrações  
+- 📑 PDFs finais  
+- 🎥 Roteiros e vídeos  
+- 📊 Dados e relatórios  
 
-* **`doc/`**: Contém a documentação do projeto. Isso pode incluir manuais de usuário, documentação técnica, diagramas, especificações e qualquer outra informação relevante para entender e utilizar o projeto.
+---
 
-* **`src/`**: Armazena o código-fonte principal do projeto. Aqui você encontrará os arquivos de código que compõem a lógica e a funcionalidade da aplicação ou biblioteca.
+## 📁 4. Estrutura de Código-Fonte
 
-* **`config/`**: Guarda os arquivos de configuração do projeto. Isso pode incluir arquivos de configuração de banco de dados, configurações de ambiente, arquivos de inicialização e outros parâmetros que podem ser ajustados.
+Organização recomendada para repositórios de código-fonte:
 
-* **`data/`**: Contém os dados utilizados pelo projeto. Isso pode incluir arquivos de dados brutos, arquivos de saída processados, bancos de dados locais (para desenvolvimento ou testes)
+```
+📁 NomeDoProjeto
+├── 📁 doc
+├── 📁 fonte
+├── 📁 configuração
+└── 📁 dados
+```
+
+**Descrições:**
+- `doc/`: Contém a documentação do projeto. Isso pode incluir manuais do usuário, documentação técnica, diagramas, especificações e qualquer outra informação relevante para entender e utilizar o projeto.
+
+- `src/`: Armazena o código-fonte principal do projeto. Aqui você encontra os arquivos de código que compõem a lógica e a funcionalidade da aplicação ou biblioteca.
+
+- `config/`: Guarda os arquivos de configuração do projeto. Isso pode incluir arquivos de configuração de banco de dados, configurações de ambiente, arquivos de inicialização e outras configurações que podem ser configuradas.
+
+- `data/`: Contém os dados utilizados pelo projeto. Isso pode incluir arquivos de dados brutos, arquivos de saída processada, bancos de dados locais (para desenvolvimento ou testes).
+
+---
+
+## 📁 5. Exemplo com Projeto REBRATS (Aplicado)
+
+### 📦 Produto
+
+**Curso - REBRATS - Livro**
+- ✍️ Manuscritos  
+- 🎨 Capas e ilustrações  
+- 📑 PDFs finais  
+
+**Curso - REBRATS - Vídeo**
+- 📝 Roteiros  
+- 🎬 Gravações brutas  
+- 🧪 Edição final  
+
+**Artigo - Produto X - Relatório**
+- 📊 Dados brutos  
+- 📈 Gráficos  
+- 📃 Documento final  
+
+---
+
+## 📌 Regras de Organização
+
+- Projetos vigentes devem estar na pasta `Projetos vigentes`.
+- Ao concluir um projeto, mova-o para `Projetos finalizados`, nomeando como `NomeDoProjeto_Ano`.
+- Classifique os projetos finalizados em dois períodos:
+  - `2017-2024`
+  - `2025+`
+- Mantenha a estrutura interna padronizada com as subpastas: `administrativo`, `financeiro`, `produto`.
+- A estrutura de código-fonte deve seguir os diretórios: `doc`, `fonte`, `configuração`, `dados`.
+- Utilize nomes **claros, consistentes e sem abreviações excessivas**.
+- Em caso de dúvidas, entre em contato com a equipe responsável pela **gestão de documentos**.
